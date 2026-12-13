@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kontakt | Namik Brkanić</title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+<body id="vrh">
+    <header>
+        <div class="traka">
+            <a class="logo" href="index.html">Namik Brkanić</a>
+            <nav aria-label="Glavna navigacija">
+                <a href="index.html">Početna</a>
+<a href="o-meni.html">O meni</a>
+<a href="radovi.html">Radovi i aktivnosti</a>
+<a href="blog.html">Blog</a>
+<a href="kontakt.html" aria-current="page">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+    
+<main>
+    <p class="nadnaslov">Javite se</p>
+    <h1>Kontakt</h1>
+    <p class="podnaslov">Za pitanja, razmjenu ideja ili mogućnosti saradnje možete koristiti obrazac ispod.</p>
+    <div class="sekcija dvije-kolone">
+        <div>
+            <form class="forma" action="#" method="get">
+                <fieldset>
+                    <legend>Vaši podaci</legend>
+                    <div class="polje">
+                        <label for="ime">Ime i prezime</label>
+                        <input type="text" id="ime" name="ime" placeholder="Unesite ime i prezime" required>
+                    </div>
+                    <div class="polje">
+                        <label for="email">E-mail adresa</label>
+                        <input type="email" id="email" name="email" placeholder="ime@primjer.ba" required>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Vaša poruka</legend>
+                    <div class="polje">
+                        <label for="razlog">Razlog kontakta</label>
+                        <select id="razlog" name="razlog">
+                            <option value="">Odaberite razlog</option>
+                            <option value="saradnja">Saradnja</option>
+                            <option value="praksa">Praksa ili posao</option>
+                            <option value="pitanje">Pitanje</option>
+                            <option value="ostalo">Ostalo</option>
+                        </select>
+                    </div>
+                    <div class="polje">
+                        <label for="poruka">Poruka</label>
+                        <textarea id="poruka" name="poruka" rows="5" placeholder="Napišite svoju poruku..." required></textarea>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Dodatno</legend>
+                    <p>Kako ste došli do ovog portfolija?</p>
+                    <div class="radio-red">
+                        <label><input type="radio" name="izvor" value="fakultet"> Fakultet</label>
+                        <label><input type="radio" name="izvor" value="preporuka"> Preporuka</label>
+                        <label><input type="radio" name="izvor" value="drugo"> Drugo</label>
+                    </div>
+                    <p><label class="checkbox-red"><input type="checkbox" name="odgovor" value="da"> Želim odgovor na e-mail</label></p>
+                </fieldset>
+                <button class="dugme" type="submit">Pošalji poruku</button>
+            </form>
+        </div>
+        <aside>
+            <h2>Gdje studiram?</h2>
+            <p>Prirodno-matematički fakultet Univerziteta u Sarajevu</p>
+            <iframe class="mapa"
+    title="Mapa Prirodno-matematičkog fakulteta Univerziteta u Sarajevu"
+    src="https://www.openstreetmap.org/export/embed.html?bbox=18.388%2C43.848%2C18.401%2C43.860&amp;layer=mapnik&amp;marker=43.854269%2C18.394628"></iframe>
+            <p><a href="https://www.openstreetmap.org/?mlat=43.854269&amp;mlon=18.394628#map=17/43.854269/18.394628"
+       target="_blank" rel="noopener">
+        Otvori mapu u novom prozoru
+    </a>
+</p>
+        </aside>
+    </div>
+</main>
+
+    <footer>
+        <div class="podnozje">
+            <p>namik.pmf@gmail.com</p>
+            <p>2026</p>
+            <p><a href="kontakt.html">Kontaktiraj me</a></p>
+        </div>
+    </footer>
+    <a class="na-vrh" href="#vrh">Na vrh ↑</a>
+</body>
+</html>
