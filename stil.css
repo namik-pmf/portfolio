@@ -1,4 +1,4 @@
-/* 1. Osnovne postavke i boje */
+/* Osnovne postavke i boje */
 :root {
     --pozadina: #f5f7f4;
     --povrsina: #ffffff;
@@ -36,7 +36,7 @@ img {
     display: block;
 }
 
-/* 2. Zaglavlje i navigacija */
+/* Zaglavlje i navigacija */
 header {
     background: var(--povrsina);
     border-bottom: 1px solid var(--rub);
@@ -80,6 +80,11 @@ nav a[aria-current="page"] {
 a:hover {
     text-decoration: underline;
 }
+input:hover,
+select:hover,
+textarea:hover {
+    outline: 1px solid var(--zelena);
+}
 a:focus,
 input:focus,
 select:focus,
@@ -89,7 +94,7 @@ button:focus {
     outline-offset: 3px;
 }
 
-/* 3. Glavni sadržaj i tipografija */
+/* Glavni sadržaj i tipografija */
 main {
     width: min(100% - 32px, 1120px);
     min-width: 0;
@@ -219,15 +224,7 @@ aside ul {
     padding-left: 20px;
     margin-bottom: 0;
 }
-.lista-cista {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-.lista-cista li {
-    padding: 8px 0;
-    border-bottom: 1px solid var(--rub);
-}
+
 .timeline {
     border-left: 3px solid var(--zelena);
     padding-left: 20px;
@@ -246,16 +243,7 @@ aside ul {
 .galerija .kartica img {
     aspect-ratio: 4 / 3;
 }
-.oznaka-ugao {
-    position: absolute;
-    top: 22px;
-    right: 22px;
-    background: var(--plava);
-    color: var(--tekst-na-plavoj);
-    padding: 5px 10px;
-    border-radius: 20px;
-    font-size: 0.75rem;
-}
+
 .tabela-omotac {
     overflow-x: auto;
     background: var(--povrsina);
@@ -380,7 +368,7 @@ footer a {
     background: var(--plava);
 }
 
-/* 4. Prilagođavanje manjim ekranima */
+/* Prilagođavanje manjim ekranima */
 @media (max-width: 800px) {
     .traka {
         align-items: flex-start;
@@ -410,7 +398,7 @@ footer a {
     }
 }
 
-/* 5. Dodatak: automatska tamna tema */
+/* Dodatak: automatska tamna tema */
 @media (prefers-color-scheme: dark) {
     :root {
         --pozadina: #17212b;
@@ -426,13 +414,17 @@ footer a {
         --tekst-na-plavoj: #17212b;
         --tekst-u-podnozju: #e8eef2;
     }
-    .dugme, .oznaka-ugao {
+    .dugme {
         color: var(--tekst-na-plavoj);
     }
     footer {
         color: var(--tekst-u-podnozju);
+        background: var(--povrsina);
     }
 }
+
+
+/* Dodatak: istaknute kartice s linkom "Više u blogu" */
 
 .kartica.istaknuta {
     display: flex;

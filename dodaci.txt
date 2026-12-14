@@ -1,8 +1,9 @@
 Pet dodataka u projektu:
-1. Vremenska linija obrazovanja na stranici o-meni.html (CSS border-left).
-2. Bočna kolona „Ukratko” na početnoj stranici (HTML aside).
-3. Plavi linkovi „Više u blogu” na tri istaknute kartice.
-4. Plutajući link „Na vrh” na svim stranicama (position: fixed).
-5. Automatska tamna tema prema postavkama uređaja (prefers-color-scheme: dark).
 
-Sve dodatke treba znati objasniti i samostalno izmijeniti.
+1. Vremenska linija obrazovanja na stranici o-meni.html.
+2. Bočna kolona „Ukratko” na početnoj stranici.
+3. Plavi linkovi „Više u blogu” na tri istaknute kartice.
+4. Plutajući link „Na vrh” na svim stranicama.
+5. Automatska tamna tema prema postavkama uređaja.
+
+
